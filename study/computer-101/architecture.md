@@ -73,7 +73,13 @@ https://www.electronics-tutorials.ws/logic/logic_10.html
 
 #### Registers
 
-Tiny ultra-fast storage inside CPU. Used for current calculations, instruction operands, temporary values. Fastest memory in the system. CPU operates mostly on registers. e.g.
+Tiny ultra-fast storage inside CPU. Used for current calculations, instruction operands, temporary values. Fastest memory in the system. CPU operates mostly on registers. e.g. The address of the next instruction lives in register.
+
+Registers are usually same size as word width of the architecture, on 64bit arch - registers hold 64bits (8 bytes). Registers can also be accessed partially, to only access a part of data they hold.
+
+- rax: 64 bit x86 register
+- eax: 32 bit register - extended ax, version 2 of 8086.
+- ax: 16 bit, first 8086 version. (ah and al are the two 8 bit registers). 8085 only had al (called "a" back then).
 
 ### ALU
 
