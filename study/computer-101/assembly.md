@@ -65,6 +65,17 @@ movsx rax, eax
 
 movsx is needed, else just mov would: 0x00000000ffffffff which is another number lol. so movsx preserves the 2's complement. it is now 0xffffffffffffffff
 
+### Interacting with the OS
+
+We use "syscall" or system call which goes through our CPU and allows us to interacts with the OS. Each syscall is indicated by its system call number, e.g. 0 and onwards. e.g 42 - connect socket to a remote server.
+
+To invoke the syscall:
+
+```
+mov rax, 42
+syscall
+```
+
 ## Explore
 
 [https://app.x64.halb.it/](https://app.x64.halb.it/)
